@@ -1,0 +1,1060 @@
+[
+  {
+    "fecha": "03/17/2026 08:02:45",
+    "sede": "",
+    "area": "",
+    "ubicacion": "",
+    "tipoProceso": "",
+    "proceso": "",
+    "centroCosto": "",
+    "piso": "",
+    "equipo": "SIST-TISONDA-G5",
+    "activo": "",
+    "usuario": "SONDA_TI",
+    "usuarioResponsable": "",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 11 Pro 64 bits",
+    "entidadPropietario": "",
+    "marca": "HP",
+    "modelo": "HP ProDesk 400 G3 SFF",
+    "tipoEquipo": "",
+    "serial": "MXL6181PXY",
+    "cpu": "GenuineIntel Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+    "coresHilos": "4/8",
+    "memoria": "7.9 GB",
+    "discoResumen": "BG6 KIOXIA 256GB (238.47 GB) | ST1000LM035-1RK172 (931.51 GB)",
+    "monitorResumen": "HWP HP E201",
+    "activoMonitor": "",
+    "ramResumen": "4 GB 2133 MHz | 4 GB 2133 MHz",
+    "ip": "172.22.1.197",
+    "mascaraRed": "",
+    "gateway": "172.22.1.1",
+    "mac": "DC-4A-3E-3E-9A-2D",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "",
+    "observaciones": "",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "DC-4A-3E-3E-9A-2D",
+        "ipv4": "172.22.1.197",
+        "gateway": "172.22.1.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "BG6 KIOXIA 256GB",
+        "serial": "8CE3_8E04_048C_389F.",
+        "tam": "238.47 GB",
+        "interfaz": "SCSI"
+      },
+      {
+        "modelo": "ST1000LM035-1RK172",
+        "serial": "WKP92D7J",
+        "tam": "931.51 GB",
+        "interfaz": "IDE"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "4 GB",
+        "vel": "2133 MHz",
+        "fab": "Samsung",
+        "parte": "M378A5143DB0-CPB",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "4 GB",
+        "vel": "2133 MHz",
+        "fab": "Unknown - [0x9B85]",
+        "parte": "CT4G4DFS8213.C8FAR2",
+        "zocalo": "DIMM3"
+      }
+    ],
+    "monitor": {
+      "marca": "HWP",
+      "modelo": "HP E201",
+      "serial": "CNC542093K"
+    },
+    "apps": [
+      {
+        "name": "7-Zip 19.00 (x64)",
+        "version": "19.00",
+        "editor": "Igor Pavlov"
+      },
+      {
+        "name": "Adobe Acrobat (64-bit)",
+        "version": "25.001.21223",
+        "editor": "Adobe"
+      },
+      {
+        "name": "Adobe Refresh Manager",
+        "version": "1.8.0",
+        "editor": "Adobe Systems Incorporated"
+      },
+      {
+        "name": "AnyDesk",
+        "version": "ad 7.0.15",
+        "editor": "AnyDesk Software GmbH"
+      },
+      {
+        "name": "Atención al cliente",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "CDBurnerXP",
+        "version": "4.5.7.6452",
+        "editor": "Canneverbe Limited"
+      },
+      {
+        "name": "Centro de información",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Comprobación de estado de PC Windows",
+        "version": "3.6.2204.08001",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Definition Update for Microsoft Office 2010 (KB3115475) 64-Bit Edition",
+        "version": "",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "Disk Drill 6.2.1278.0",
+        "version": "6.2.1278.0",
+        "editor": "CleverFiles"
+      },
+      {
+        "name": "Disk Drill 6.2.1278.0 (x64)",
+        "version": "6.2.1278.0",
+        "editor": "CleverFiles"
+      },
+      {
+        "name": "Dokan Library 2.3.1.1000 (x64)",
+        "version": "2.3.1.1000",
+        "editor": "Dokany Project"
+      },
+      {
+        "name": "Dokan Library 2.3.1.1000 Bundle",
+        "version": "2.3.1.1000",
+        "editor": "Dokany Project"
+      },
+      {
+        "name": "Free Studio",
+        "version": "6.6.35.323",
+        "editor": "Digital Wave Ltd"
+      },
+      {
+        "name": "Google Chrome",
+        "version": "146.0.7680.80",
+        "editor": "Google LLC"
+      },
+      {
+        "name": "HP LaserJet Professional P1100-P1560-P1600 Series",
+        "version": "",
+        "editor": ""
+      },
+      {
+        "name": "hppLaserJetService",
+        "version": "001.001.0.0",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "hppP1100P1560P1600SeriesLaserJetService",
+        "version": "001.001.0.0",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "hppusgP1100P1560P1600Series",
+        "version": "1.0.0.1",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "HPSSupply",
+        "version": "2.1.1.0000",
+        "editor": "Hewlett Packard Development Company L.P."
+      },
+      {
+        "name": "IBM System i Access para Windows V6R1M0",
+        "version": "06.01.0001",
+        "editor": "IBM"
+      },
+      {
+        "name": "Información sobre reciclaje de residuos de la UE",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Intel(R) NVME Miniport and Filter Device Management",
+        "version": "5.3.0.1005",
+        "editor": ""
+      },
+      {
+        "name": "Java 7 Update 79",
+        "version": "7.0.790",
+        "editor": "Oracle"
+      },
+      {
+        "name": "Java Auto Updater",
+        "version": "2.1.79.15",
+        "editor": "Oracle, Inc."
+      },
+      {
+        "name": "Lexmark Local Scan 5.0.0 Scan Driver",
+        "version": "5.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Network Twain Scan Driver",
+        "version": "1.27.191.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Printer Software G3 XL Print Driver",
+        "version": "3.9.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Universal Fax Driver",
+        "version": "3.0.4.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "MarketResearch",
+        "version": "130.0.374.000",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "Microsoft .NET Host - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft .NET Host FX Resolver - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft .NET Runtime - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Edge",
+        "version": "146.0.3856.59",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Office 32-bit Components 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Profesional Plus 2019 - es-es",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Basque) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Catalan) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (English) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (French) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Galician) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Portuguese (Brazil)) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proofing (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Shared 32-bit MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Shared MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office SharePoint Designer 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office SharePoint Designer MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft SharePoint Designer 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
+        "version": "1.25.28902",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "Microsoft Update Health Tools",
+        "version": "3.74.0.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
+        "version": "9.0.30729.6161",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161",
+        "version": "9.0.30729.6161",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
+        "version": "10.0.40219",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
+        "version": "10.0.40219",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
+        "version": "14.50.35719.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719",
+        "version": "14.50.35719.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
+        "version": "10.0.50903",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Windows Desktop Runtime - 9.0.14 (x64)",
+        "version": "9.0.14.35819",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Mozilla Firefox (x64 es-ES)",
+        "version": "148.0.2",
+        "editor": "Mozilla"
+      },
+      {
+        "name": "Mozilla Maintenance Service",
+        "version": "146.0",
+        "editor": "Mozilla"
+      },
+      {
+        "name": "NetTime",
+        "version": "",
+        "editor": "Mark Griffiths"
+      },
+      {
+        "name": "Office 16 Click-to-Run Extensibility Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Office 16 Click-to-Run Licensing Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Office 16 Click-to-Run Localization Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "OpenOffice 4.1.16",
+        "version": "4.116.9816",
+        "editor": "Apache Software Foundation"
+      },
+      {
+        "name": "Paquete de controladores de Windows - Lexmark International Printer  (01/28/2016 3.9.0.0)",
+        "version": "01/28/2016 3.9.0.0",
+        "editor": "Lexmark International"
+      },
+      {
+        "name": "Paquete de controladores de Windows - Lexmark International Printer  (10/02/2015 3.0.4.0)",
+        "version": "10/02/2015 3.0.4.0",
+        "editor": "Lexmark International"
+      },
+      {
+        "name": "PDFCreator",
+        "version": "3.5.1",
+        "editor": "pdfforge GmbH"
+      },
+      {
+        "name": "PDF-XChange Editor",
+        "version": "7.0.328.2",
+        "editor": "Tracker Software Products (Canada) Ltd."
+      },
+      {
+        "name": "PowerShell 7-x64",
+        "version": "7.5.5.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "PuTTY release 0.83 (64-bit)",
+        "version": "0.83.0.0",
+        "editor": "Simon Tatham"
+      },
+      {
+        "name": "RadiAnt DICOM Viewer (64-bit)",
+        "version": "2025.1.0.1600",
+        "editor": "Medixant"
+      },
+      {
+        "name": "Realtek High Definition Audio Driver",
+        "version": "6.0.1.8335",
+        "editor": "Realtek Semiconductor Corp."
+      },
+      {
+        "name": "RealVNC Viewer 7.15.1",
+        "version": "7.15.1.18",
+        "editor": "RealVNC"
+      },
+      {
+        "name": "RecoveryRobot Hard Drive Recovery version 1.3.3",
+        "version": "1.3.3",
+        "editor": "SharpNight Co,Ltd"
+      },
+      {
+        "name": "Service Pack 2 for Microsoft Office 2010 (KB2687455) 64-Bit Edition",
+        "version": "",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "TightVNC",
+        "version": "2.8.59.0",
+        "editor": "GlavSoft LLC."
+      },
+      {
+        "name": "Update for x64-based Windows Systems (KB5001716)",
+        "version": "8.94.0.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "VLC media player",
+        "version": "3.0.21",
+        "editor": "VideoLAN"
+      },
+      {
+        "name": "Watchtower Library - español",
+        "version": "19.0",
+        "editor": "Watchtower Bible and Tract Society of Pennsylvania, Inc."
+      },
+      {
+        "name": "WebView2 Runtime de Microsoft Edge",
+        "version": "146.0.3856.62",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Winamp",
+        "version": "5.666",
+        "editor": "Nullsoft, Inc"
+      },
+      {
+        "name": "WinRAR 7.20 (64-bit)",
+        "version": "7.20.0",
+        "editor": "win.rar GmbH"
+      },
+      {
+        "name": "Zoom Workplace",
+        "version": "6.7.8 (32670)",
+        "editor": "Zoom Communications, Inc."
+      }
+    ],
+    "nombreRed": "hun.edu.co",
+    "ssid": "",
+    "id": 1
+  },
+  {
+    "fecha": "03/17/2026 08:02:45",
+    "sede": "",
+    "area": "",
+    "ubicacion": "",
+    "tipoProceso": "",
+    "proceso": "",
+    "centroCosto": "",
+    "piso": "",
+    "equipo": "SIST-TISONDA-G5",
+    "activo": "",
+    "usuario": "SONDA_TI",
+    "usuarioResponsable": "",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 11 Pro 64 bits",
+    "entidadPropietario": "",
+    "marca": "HP",
+    "modelo": "HP ProDesk 400 G3 SFF",
+    "tipoEquipo": "",
+    "serial": "MXL6181PXY",
+    "cpu": "GenuineIntel Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+    "coresHilos": "4/8",
+    "memoria": "7.9 GB",
+    "discoResumen": "BG6 KIOXIA 256GB (238.47 GB) | ST1000LM035-1RK172 (931.51 GB)",
+    "monitorResumen": "HWP HP E201",
+    "activoMonitor": "",
+    "ramResumen": "4 GB 2133 MHz | 4 GB 2133 MHz",
+    "ip": "172.22.1.197",
+    "mascaraRed": "",
+    "gateway": "172.22.1.1",
+    "mac": "DC-4A-3E-3E-9A-2D",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "",
+    "observaciones": "",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "DC-4A-3E-3E-9A-2D",
+        "ipv4": "172.22.1.197",
+        "gateway": "172.22.1.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "BG6 KIOXIA 256GB",
+        "serial": "8CE3_8E04_048C_389F.",
+        "tam": "238.47 GB",
+        "interfaz": "SCSI"
+      },
+      {
+        "modelo": "ST1000LM035-1RK172",
+        "serial": "WKP92D7J",
+        "tam": "931.51 GB",
+        "interfaz": "IDE"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "4 GB",
+        "vel": "2133 MHz",
+        "fab": "Samsung",
+        "parte": "M378A5143DB0-CPB",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "4 GB",
+        "vel": "2133 MHz",
+        "fab": "Unknown - [0x9B85]",
+        "parte": "CT4G4DFS8213.C8FAR2",
+        "zocalo": "DIMM3"
+      }
+    ],
+    "monitor": {
+      "marca": "HWP",
+      "modelo": "HP E201",
+      "serial": "CNC542093K"
+    },
+    "apps": [
+      {
+        "name": "7-Zip 19.00 (x64)",
+        "version": "19.00",
+        "editor": "Igor Pavlov"
+      },
+      {
+        "name": "Adobe Acrobat (64-bit)",
+        "version": "25.001.21223",
+        "editor": "Adobe"
+      },
+      {
+        "name": "Adobe Refresh Manager",
+        "version": "1.8.0",
+        "editor": "Adobe Systems Incorporated"
+      },
+      {
+        "name": "AnyDesk",
+        "version": "ad 7.0.15",
+        "editor": "AnyDesk Software GmbH"
+      },
+      {
+        "name": "Atención al cliente",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "CDBurnerXP",
+        "version": "4.5.7.6452",
+        "editor": "Canneverbe Limited"
+      },
+      {
+        "name": "Centro de información",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Comprobación de estado de PC Windows",
+        "version": "3.6.2204.08001",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Definition Update for Microsoft Office 2010 (KB3115475) 64-Bit Edition",
+        "version": "",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "Disk Drill 6.2.1278.0",
+        "version": "6.2.1278.0",
+        "editor": "CleverFiles"
+      },
+      {
+        "name": "Disk Drill 6.2.1278.0 (x64)",
+        "version": "6.2.1278.0",
+        "editor": "CleverFiles"
+      },
+      {
+        "name": "Dokan Library 2.3.1.1000 (x64)",
+        "version": "2.3.1.1000",
+        "editor": "Dokany Project"
+      },
+      {
+        "name": "Dokan Library 2.3.1.1000 Bundle",
+        "version": "2.3.1.1000",
+        "editor": "Dokany Project"
+      },
+      {
+        "name": "Free Studio",
+        "version": "6.6.35.323",
+        "editor": "Digital Wave Ltd"
+      },
+      {
+        "name": "Google Chrome",
+        "version": "146.0.7680.80",
+        "editor": "Google LLC"
+      },
+      {
+        "name": "HP LaserJet Professional P1100-P1560-P1600 Series",
+        "version": "",
+        "editor": ""
+      },
+      {
+        "name": "hppLaserJetService",
+        "version": "001.001.0.0",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "hppP1100P1560P1600SeriesLaserJetService",
+        "version": "001.001.0.0",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "hppusgP1100P1560P1600Series",
+        "version": "1.0.0.1",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "HPSSupply",
+        "version": "2.1.1.0000",
+        "editor": "Hewlett Packard Development Company L.P."
+      },
+      {
+        "name": "IBM System i Access para Windows V6R1M0",
+        "version": "06.01.0001",
+        "editor": "IBM"
+      },
+      {
+        "name": "Información sobre reciclaje de residuos de la UE",
+        "version": "1.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Intel(R) NVME Miniport and Filter Device Management",
+        "version": "5.3.0.1005",
+        "editor": ""
+      },
+      {
+        "name": "Java 7 Update 79",
+        "version": "7.0.790",
+        "editor": "Oracle"
+      },
+      {
+        "name": "Java Auto Updater",
+        "version": "2.1.79.15",
+        "editor": "Oracle, Inc."
+      },
+      {
+        "name": "Lexmark Local Scan 5.0.0 Scan Driver",
+        "version": "5.0.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Network Twain Scan Driver",
+        "version": "1.27.191.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Printer Software G3 XL Print Driver",
+        "version": "3.9.0.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "Lexmark Universal Fax Driver",
+        "version": "3.0.4.0",
+        "editor": "Lexmark International, Inc."
+      },
+      {
+        "name": "MarketResearch",
+        "version": "130.0.374.000",
+        "editor": "Hewlett-Packard"
+      },
+      {
+        "name": "Microsoft .NET Host - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft .NET Host FX Resolver - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft .NET Runtime - 9.0.14 (x64)",
+        "version": "72.56.48826",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Edge",
+        "version": "146.0.3856.59",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Office 32-bit Components 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Profesional Plus 2019 - es-es",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Basque) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Catalan) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (English) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (French) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Galician) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Portuguese (Brazil)) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proof (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Proofing (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Shared 32-bit MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office Shared MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office SharePoint Designer 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Office SharePoint Designer MUI (Spanish) 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft SharePoint Designer 2010",
+        "version": "14.0.7015.1000",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
+        "version": "1.25.28902",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "Microsoft Update Health Tools",
+        "version": "3.74.0.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
+        "version": "9.0.30729.6161",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161",
+        "version": "9.0.30729.6161",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
+        "version": "10.0.40219",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
+        "version": "10.0.40219",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
+        "version": "14.50.35719",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
+        "version": "14.50.35719.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719",
+        "version": "14.50.35719.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
+        "version": "10.0.50903",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Microsoft Windows Desktop Runtime - 9.0.14 (x64)",
+        "version": "9.0.14.35819",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Mozilla Firefox (x64 es-ES)",
+        "version": "148.0.2",
+        "editor": "Mozilla"
+      },
+      {
+        "name": "Mozilla Maintenance Service",
+        "version": "146.0",
+        "editor": "Mozilla"
+      },
+      {
+        "name": "NetTime",
+        "version": "",
+        "editor": "Mark Griffiths"
+      },
+      {
+        "name": "Office 16 Click-to-Run Extensibility Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Office 16 Click-to-Run Licensing Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Office 16 Click-to-Run Localization Component",
+        "version": "16.0.10417.20097",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "OpenOffice 4.1.16",
+        "version": "4.116.9816",
+        "editor": "Apache Software Foundation"
+      },
+      {
+        "name": "Paquete de controladores de Windows - Lexmark International Printer  (01/28/2016 3.9.0.0)",
+        "version": "01/28/2016 3.9.0.0",
+        "editor": "Lexmark International"
+      },
+      {
+        "name": "Paquete de controladores de Windows - Lexmark International Printer  (10/02/2015 3.0.4.0)",
+        "version": "10/02/2015 3.0.4.0",
+        "editor": "Lexmark International"
+      },
+      {
+        "name": "PDFCreator",
+        "version": "3.5.1",
+        "editor": "pdfforge GmbH"
+      },
+      {
+        "name": "PDF-XChange Editor",
+        "version": "7.0.328.2",
+        "editor": "Tracker Software Products (Canada) Ltd."
+      },
+      {
+        "name": "PowerShell 7-x64",
+        "version": "7.5.5.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "PuTTY release 0.83 (64-bit)",
+        "version": "0.83.0.0",
+        "editor": "Simon Tatham"
+      },
+      {
+        "name": "RadiAnt DICOM Viewer (64-bit)",
+        "version": "2025.1.0.1600",
+        "editor": "Medixant"
+      },
+      {
+        "name": "Realtek High Definition Audio Driver",
+        "version": "6.0.1.8335",
+        "editor": "Realtek Semiconductor Corp."
+      },
+      {
+        "name": "RealVNC Viewer 7.15.1",
+        "version": "7.15.1.18",
+        "editor": "RealVNC"
+      },
+      {
+        "name": "RecoveryRobot Hard Drive Recovery version 1.3.3",
+        "version": "1.3.3",
+        "editor": "SharpNight Co,Ltd"
+      },
+      {
+        "name": "Service Pack 2 for Microsoft Office 2010 (KB2687455) 64-Bit Edition",
+        "version": "",
+        "editor": "Microsoft"
+      },
+      {
+        "name": "TightVNC",
+        "version": "2.8.59.0",
+        "editor": "GlavSoft LLC."
+      },
+      {
+        "name": "Update for x64-based Windows Systems (KB5001716)",
+        "version": "8.94.0.0",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "VLC media player",
+        "version": "3.0.21",
+        "editor": "VideoLAN"
+      },
+      {
+        "name": "Watchtower Library - español",
+        "version": "19.0",
+        "editor": "Watchtower Bible and Tract Society of Pennsylvania, Inc."
+      },
+      {
+        "name": "WebView2 Runtime de Microsoft Edge",
+        "version": "146.0.3856.62",
+        "editor": "Microsoft Corporation"
+      },
+      {
+        "name": "Winamp",
+        "version": "5.666",
+        "editor": "Nullsoft, Inc"
+      },
+      {
+        "name": "WinRAR 7.20 (64-bit)",
+        "version": "7.20.0",
+        "editor": "win.rar GmbH"
+      },
+      {
+        "name": "Zoom Workplace",
+        "version": "6.7.8 (32670)",
+        "editor": "Zoom Communications, Inc."
+      }
+    ],
+    "nombreRed": "hun.edu.co",
+    "ssid": "",
+    "id": 2
+  }
+]

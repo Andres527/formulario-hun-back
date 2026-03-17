@@ -159,7 +159,8 @@ app.post("/api/parse", upload.single("file"), (req, res) => {
 // POST save record
 app.post("/api/inventory", (req, res) => {
   const inv = loadInventory();
-  const record = { ...req.body, id: Date.now() };
+  const nextId = inv.length > 0 ? Math.max(...inv.map(r => r.id)) + 1 : 1;
+  const record = { ...req.body, id: nextId };
   inv.push(record);
   saveInventory(inv);
   res.json(record);
