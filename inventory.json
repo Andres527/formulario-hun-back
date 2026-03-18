@@ -1,567 +1,113 @@
 [
   {
-    "fecha": "03/17/2026 08:02:45",
-    "sede": "",
-    "area": "",
-    "ubicacion": "",
-    "tipoProceso": "",
-    "proceso": "",
-    "centroCosto": "",
-    "piso": "",
-    "equipo": "SIST-TISONDA-G5",
-    "activo": "",
-    "usuario": "SONDA_TI",
-    "usuarioResponsable": "",
+    "id": 1,
+    "fecha": "03/10/2026 09:15:22",
+    "sede": "Sede Principal",
+    "area": "FACTURACION",
+    "ubicacion": "OFICINA DE FACTURACION",
+    "tipoProceso": "MISIONAL",
+    "proceso": "FACTURACION",
+    "centroCosto": "ADMINISTRACION HOSPITAL",
+    "piso": "1",
+    "equipo": "FAC-PC-01",
+    "activo": "145001",
+    "usuario": "jperez",
+    "usuarioResponsable": "Juan Pérez",
     "dominio": "hun.edu.co",
-    "so": "Microsoft Windows 11 Pro 64 bits",
-    "entidadPropietario": "",
-    "marca": "HP",
-    "modelo": "HP ProDesk 400 G3 SFF",
-    "tipoEquipo": "",
-    "serial": "MXL6181PXY",
-    "cpu": "GenuineIntel Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
-    "coresHilos": "4/8",
-    "memoria": "7.9 GB",
-    "discoResumen": "BG6 KIOXIA 256GB (238.47 GB) | ST1000LM035-1RK172 (931.51 GB)",
-    "monitorResumen": "HWP HP E201",
-    "activoMonitor": "",
-    "ramResumen": "4 GB 2133 MHz | 4 GB 2133 MHz",
-    "ip": "172.22.1.197",
-    "mascaraRed": "",
-    "gateway": "172.22.1.1",
-    "mac": "DC-4A-3E-3E-9A-2D",
+    "so": "Microsoft Windows 10 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Dell",
+    "modelo": "OptiPlex 7080",
+    "tipoEquipo": "Desktop",
+    "serial": "DLLF3X1",
+    "cpu": "Intel(R) Core(TM) i5-10500 CPU @ 3.10GHz",
+    "coresHilos": "6/12",
+    "memoria": "8 GB",
+    "discoResumen": "Samsung SSD 256GB (238 GB)",
+    "monitorResumen": "Dell E2020H",
+    "activoMonitor": "145100",
+    "ramResumen": "8 GB 2666 MHz",
+    "ip": "172.22.2.10",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.2.1",
+    "mac": "A4-B1-C2-D3-E4-F5",
     "wirelessMac": "",
-    "etiquetaPuntoRed": "",
+    "etiquetaPuntoRed": "FAC-P1-01",
     "observaciones": "",
+    "antivirus": "BITDEFENDER",
+    "office": "2019",
+    "estado": "Ok",
     "netAdapters": [
       {
         "adaptador": "Ethernet",
-        "mac": "DC-4A-3E-3E-9A-2D",
-        "ipv4": "172.22.1.197",
-        "gateway": "172.22.1.1",
+        "mac": "A4-B1-C2-D3-E4-F5",
+        "ipv4": "172.22.2.10",
+        "gateway": "172.22.2.1",
         "dns": "172.22.4.51, 172.22.4.52"
       }
     ],
     "discos": [
       {
-        "modelo": "BG6 KIOXIA 256GB",
-        "serial": "8CE3_8E04_048C_389F.",
-        "tam": "238.47 GB",
-        "interfaz": "SCSI"
-      },
-      {
-        "modelo": "ST1000LM035-1RK172",
-        "serial": "WKP92D7J",
-        "tam": "931.51 GB",
-        "interfaz": "IDE"
+        "modelo": "Samsung SSD 256GB",
+        "serial": "S3EVNX0K",
+        "tam": "238 GB",
+        "interfaz": "SATA"
       }
     ],
     "memorias": [
       {
-        "cap": "4 GB",
-        "vel": "2133 MHz",
-        "fab": "Samsung",
-        "parte": "M378A5143DB0-CPB",
+        "cap": "8 GB",
+        "vel": "2666 MHz",
+        "fab": "Kingston",
+        "parte": "KVR26N19S8/8",
         "zocalo": "DIMM1"
-      },
-      {
-        "cap": "4 GB",
-        "vel": "2133 MHz",
-        "fab": "Unknown - [0x9B85]",
-        "parte": "CT4G4DFS8213.C8FAR2",
-        "zocalo": "DIMM3"
       }
     ],
     "monitor": {
-      "marca": "HWP",
-      "modelo": "HP E201",
-      "serial": "CNC542093K"
+      "marca": "Dell",
+      "modelo": "E2020H",
+      "serial": "CN0X2V1"
     },
-    "apps": [
-      {
-        "name": "7-Zip 19.00 (x64)",
-        "version": "19.00",
-        "editor": "Igor Pavlov"
-      },
-      {
-        "name": "Adobe Acrobat (64-bit)",
-        "version": "25.001.21223",
-        "editor": "Adobe"
-      },
-      {
-        "name": "Adobe Refresh Manager",
-        "version": "1.8.0",
-        "editor": "Adobe Systems Incorporated"
-      },
-      {
-        "name": "AnyDesk",
-        "version": "ad 7.0.15",
-        "editor": "AnyDesk Software GmbH"
-      },
-      {
-        "name": "Atención al cliente",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "CDBurnerXP",
-        "version": "4.5.7.6452",
-        "editor": "Canneverbe Limited"
-      },
-      {
-        "name": "Centro de información",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Comprobación de estado de PC Windows",
-        "version": "3.6.2204.08001",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Definition Update for Microsoft Office 2010 (KB3115475) 64-Bit Edition",
-        "version": "",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "Disk Drill 6.2.1278.0",
-        "version": "6.2.1278.0",
-        "editor": "CleverFiles"
-      },
-      {
-        "name": "Disk Drill 6.2.1278.0 (x64)",
-        "version": "6.2.1278.0",
-        "editor": "CleverFiles"
-      },
-      {
-        "name": "Dokan Library 2.3.1.1000 (x64)",
-        "version": "2.3.1.1000",
-        "editor": "Dokany Project"
-      },
-      {
-        "name": "Dokan Library 2.3.1.1000 Bundle",
-        "version": "2.3.1.1000",
-        "editor": "Dokany Project"
-      },
-      {
-        "name": "Free Studio",
-        "version": "6.6.35.323",
-        "editor": "Digital Wave Ltd"
-      },
-      {
-        "name": "Google Chrome",
-        "version": "146.0.7680.80",
-        "editor": "Google LLC"
-      },
-      {
-        "name": "HP LaserJet Professional P1100-P1560-P1600 Series",
-        "version": "",
-        "editor": ""
-      },
-      {
-        "name": "hppLaserJetService",
-        "version": "001.001.0.0",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "hppP1100P1560P1600SeriesLaserJetService",
-        "version": "001.001.0.0",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "hppusgP1100P1560P1600Series",
-        "version": "1.0.0.1",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "HPSSupply",
-        "version": "2.1.1.0000",
-        "editor": "Hewlett Packard Development Company L.P."
-      },
-      {
-        "name": "IBM System i Access para Windows V6R1M0",
-        "version": "06.01.0001",
-        "editor": "IBM"
-      },
-      {
-        "name": "Información sobre reciclaje de residuos de la UE",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Intel(R) NVME Miniport and Filter Device Management",
-        "version": "5.3.0.1005",
-        "editor": ""
-      },
-      {
-        "name": "Java 7 Update 79",
-        "version": "7.0.790",
-        "editor": "Oracle"
-      },
-      {
-        "name": "Java Auto Updater",
-        "version": "2.1.79.15",
-        "editor": "Oracle, Inc."
-      },
-      {
-        "name": "Lexmark Local Scan 5.0.0 Scan Driver",
-        "version": "5.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Network Twain Scan Driver",
-        "version": "1.27.191.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Printer Software G3 XL Print Driver",
-        "version": "3.9.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Universal Fax Driver",
-        "version": "3.0.4.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "MarketResearch",
-        "version": "130.0.374.000",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "Microsoft .NET Host - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft .NET Host FX Resolver - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft .NET Runtime - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Edge",
-        "version": "146.0.3856.59",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Office 32-bit Components 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Profesional Plus 2019 - es-es",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Basque) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Catalan) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (English) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (French) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Galician) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Portuguese (Brazil)) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proofing (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Shared 32-bit MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Shared MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office SharePoint Designer 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office SharePoint Designer MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft SharePoint Designer 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
-        "version": "1.25.28902",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "Microsoft Update Health Tools",
-        "version": "3.74.0.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
-        "version": "9.0.30729.6161",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161",
-        "version": "9.0.30729.6161",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
-        "version": "10.0.40219",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
-        "version": "10.0.40219",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
-        "version": "14.50.35719.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719",
-        "version": "14.50.35719.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
-        "version": "10.0.50903",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Windows Desktop Runtime - 9.0.14 (x64)",
-        "version": "9.0.14.35819",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Mozilla Firefox (x64 es-ES)",
-        "version": "148.0.2",
-        "editor": "Mozilla"
-      },
-      {
-        "name": "Mozilla Maintenance Service",
-        "version": "146.0",
-        "editor": "Mozilla"
-      },
-      {
-        "name": "NetTime",
-        "version": "",
-        "editor": "Mark Griffiths"
-      },
-      {
-        "name": "Office 16 Click-to-Run Extensibility Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Office 16 Click-to-Run Licensing Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Office 16 Click-to-Run Localization Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "OpenOffice 4.1.16",
-        "version": "4.116.9816",
-        "editor": "Apache Software Foundation"
-      },
-      {
-        "name": "Paquete de controladores de Windows - Lexmark International Printer  (01/28/2016 3.9.0.0)",
-        "version": "01/28/2016 3.9.0.0",
-        "editor": "Lexmark International"
-      },
-      {
-        "name": "Paquete de controladores de Windows - Lexmark International Printer  (10/02/2015 3.0.4.0)",
-        "version": "10/02/2015 3.0.4.0",
-        "editor": "Lexmark International"
-      },
-      {
-        "name": "PDFCreator",
-        "version": "3.5.1",
-        "editor": "pdfforge GmbH"
-      },
-      {
-        "name": "PDF-XChange Editor",
-        "version": "7.0.328.2",
-        "editor": "Tracker Software Products (Canada) Ltd."
-      },
-      {
-        "name": "PowerShell 7-x64",
-        "version": "7.5.5.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "PuTTY release 0.83 (64-bit)",
-        "version": "0.83.0.0",
-        "editor": "Simon Tatham"
-      },
-      {
-        "name": "RadiAnt DICOM Viewer (64-bit)",
-        "version": "2025.1.0.1600",
-        "editor": "Medixant"
-      },
-      {
-        "name": "Realtek High Definition Audio Driver",
-        "version": "6.0.1.8335",
-        "editor": "Realtek Semiconductor Corp."
-      },
-      {
-        "name": "RealVNC Viewer 7.15.1",
-        "version": "7.15.1.18",
-        "editor": "RealVNC"
-      },
-      {
-        "name": "RecoveryRobot Hard Drive Recovery version 1.3.3",
-        "version": "1.3.3",
-        "editor": "SharpNight Co,Ltd"
-      },
-      {
-        "name": "Service Pack 2 for Microsoft Office 2010 (KB2687455) 64-Bit Edition",
-        "version": "",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "TightVNC",
-        "version": "2.8.59.0",
-        "editor": "GlavSoft LLC."
-      },
-      {
-        "name": "Update for x64-based Windows Systems (KB5001716)",
-        "version": "8.94.0.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "VLC media player",
-        "version": "3.0.21",
-        "editor": "VideoLAN"
-      },
-      {
-        "name": "Watchtower Library - español",
-        "version": "19.0",
-        "editor": "Watchtower Bible and Tract Society of Pennsylvania, Inc."
-      },
-      {
-        "name": "WebView2 Runtime de Microsoft Edge",
-        "version": "146.0.3856.62",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Winamp",
-        "version": "5.666",
-        "editor": "Nullsoft, Inc"
-      },
-      {
-        "name": "WinRAR 7.20 (64-bit)",
-        "version": "7.20.0",
-        "editor": "win.rar GmbH"
-      },
-      {
-        "name": "Zoom Workplace",
-        "version": "6.7.8 (32670)",
-        "editor": "Zoom Communications, Inc."
-      }
-    ],
-    "nombreRed": "hun.edu.co",
-    "ssid": "",
-    "id": 1
+    "apps": []
   },
   {
+    "id": 2,
     "fecha": "03/17/2026 08:02:45",
-    "sede": "",
-    "area": "",
-    "ubicacion": "",
-    "tipoProceso": "",
-    "proceso": "",
-    "centroCosto": "",
-    "piso": "",
+    "sede": "Sede Principal",
+    "area": "SISTEMAS",
+    "ubicacion": "TIC",
+    "tipoProceso": "APOYO",
+    "proceso": "GESTION DE TIC",
+    "centroCosto": "GESTION DE OPERACIONES",
+    "piso": "2",
     "equipo": "SIST-TISONDA-G5",
-    "activo": "",
+    "activo": "145664",
     "usuario": "SONDA_TI",
-    "usuarioResponsable": "",
+    "usuarioResponsable": "Soporte SONDA",
     "dominio": "hun.edu.co",
     "so": "Microsoft Windows 11 Pro 64 bits",
-    "entidadPropietario": "",
+    "entidadPropietario": "SONDA",
     "marca": "HP",
     "modelo": "HP ProDesk 400 G3 SFF",
-    "tipoEquipo": "",
+    "tipoEquipo": "Desktop",
     "serial": "MXL6181PXY",
-    "cpu": "GenuineIntel Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+    "cpu": "Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
     "coresHilos": "4/8",
-    "memoria": "7.9 GB",
-    "discoResumen": "BG6 KIOXIA 256GB (238.47 GB) | ST1000LM035-1RK172 (931.51 GB)",
-    "monitorResumen": "HWP HP E201",
+    "memoria": "8 GB",
+    "discoResumen": "KIOXIA 256GB | ST1000LM035 (931 GB)",
+    "monitorResumen": "HP E201",
     "activoMonitor": "",
     "ramResumen": "4 GB 2133 MHz | 4 GB 2133 MHz",
     "ip": "172.22.1.197",
-    "mascaraRed": "",
+    "mascaraRed": "255.255.255.0",
     "gateway": "172.22.1.1",
     "mac": "DC-4A-3E-3E-9A-2D",
     "wirelessMac": "",
     "etiquetaPuntoRed": "",
     "observaciones": "",
+    "antivirus": "Cortex",
+    "office": "2019",
+    "estado": "Ok",
     "netAdapters": [
       {
         "adaptador": "Ethernet",
@@ -574,7 +120,7 @@
     "discos": [
       {
         "modelo": "BG6 KIOXIA 256GB",
-        "serial": "8CE3_8E04_048C_389F.",
+        "serial": "8CE3_8E04",
         "tam": "238.47 GB",
         "interfaz": "SCSI"
       },
@@ -596,8 +142,8 @@
       {
         "cap": "4 GB",
         "vel": "2133 MHz",
-        "fab": "Unknown - [0x9B85]",
-        "parte": "CT4G4DFS8213.C8FAR2",
+        "fab": "Unknown",
+        "parte": "CT4G4DFS8213",
         "zocalo": "DIMM3"
       }
     ],
@@ -608,453 +154,696 @@
     },
     "apps": [
       {
-        "name": "7-Zip 19.00 (x64)",
-        "version": "19.00",
-        "editor": "Igor Pavlov"
-      },
-      {
-        "name": "Adobe Acrobat (64-bit)",
-        "version": "25.001.21223",
-        "editor": "Adobe"
-      },
-      {
-        "name": "Adobe Refresh Manager",
-        "version": "1.8.0",
-        "editor": "Adobe Systems Incorporated"
-      },
-      {
-        "name": "AnyDesk",
-        "version": "ad 7.0.15",
-        "editor": "AnyDesk Software GmbH"
-      },
-      {
-        "name": "Atención al cliente",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "CDBurnerXP",
-        "version": "4.5.7.6452",
-        "editor": "Canneverbe Limited"
-      },
-      {
-        "name": "Centro de información",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Comprobación de estado de PC Windows",
-        "version": "3.6.2204.08001",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Definition Update for Microsoft Office 2010 (KB3115475) 64-Bit Edition",
-        "version": "",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "Disk Drill 6.2.1278.0",
-        "version": "6.2.1278.0",
-        "editor": "CleverFiles"
-      },
-      {
-        "name": "Disk Drill 6.2.1278.0 (x64)",
-        "version": "6.2.1278.0",
-        "editor": "CleverFiles"
-      },
-      {
-        "name": "Dokan Library 2.3.1.1000 (x64)",
-        "version": "2.3.1.1000",
-        "editor": "Dokany Project"
-      },
-      {
-        "name": "Dokan Library 2.3.1.1000 Bundle",
-        "version": "2.3.1.1000",
-        "editor": "Dokany Project"
-      },
-      {
-        "name": "Free Studio",
-        "version": "6.6.35.323",
-        "editor": "Digital Wave Ltd"
-      },
-      {
         "name": "Google Chrome",
         "version": "146.0.7680.80",
         "editor": "Google LLC"
       },
       {
-        "name": "HP LaserJet Professional P1100-P1560-P1600 Series",
-        "version": "",
-        "editor": ""
-      },
-      {
-        "name": "hppLaserJetService",
-        "version": "001.001.0.0",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "hppP1100P1560P1600SeriesLaserJetService",
-        "version": "001.001.0.0",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "hppusgP1100P1560P1600Series",
-        "version": "1.0.0.1",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "HPSSupply",
-        "version": "2.1.1.0000",
-        "editor": "Hewlett Packard Development Company L.P."
-      },
-      {
-        "name": "IBM System i Access para Windows V6R1M0",
-        "version": "06.01.0001",
-        "editor": "IBM"
-      },
-      {
-        "name": "Información sobre reciclaje de residuos de la UE",
-        "version": "1.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Intel(R) NVME Miniport and Filter Device Management",
-        "version": "5.3.0.1005",
-        "editor": ""
-      },
-      {
-        "name": "Java 7 Update 79",
-        "version": "7.0.790",
-        "editor": "Oracle"
-      },
-      {
-        "name": "Java Auto Updater",
-        "version": "2.1.79.15",
-        "editor": "Oracle, Inc."
-      },
-      {
-        "name": "Lexmark Local Scan 5.0.0 Scan Driver",
-        "version": "5.0.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Network Twain Scan Driver",
-        "version": "1.27.191.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Printer Software G3 XL Print Driver",
-        "version": "3.9.0.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "Lexmark Universal Fax Driver",
-        "version": "3.0.4.0",
-        "editor": "Lexmark International, Inc."
-      },
-      {
-        "name": "MarketResearch",
-        "version": "130.0.374.000",
-        "editor": "Hewlett-Packard"
-      },
-      {
-        "name": "Microsoft .NET Host - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft .NET Host FX Resolver - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft .NET Runtime - 9.0.14 (x64)",
-        "version": "72.56.48826",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Edge",
-        "version": "146.0.3856.59",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Office 32-bit Components 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Profesional Plus 2019 - es-es",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Basque) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Catalan) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (English) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (French) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Galician) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Portuguese (Brazil)) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proof (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Proofing (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Shared 32-bit MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office Shared MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office SharePoint Designer 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Office SharePoint Designer MUI (Spanish) 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft SharePoint Designer 2010",
-        "version": "14.0.7015.1000",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
-        "version": "1.25.28902",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "Microsoft Update Health Tools",
-        "version": "3.74.0.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
-        "version": "9.0.30729.6161",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161",
-        "version": "9.0.30729.6161",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
-        "version": "10.0.40219",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
-        "version": "10.0.40219",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
-        "version": "14.50.35719",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
-        "version": "14.50.35719.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719",
-        "version": "14.50.35719.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Visual Studio 2010 Tools for Office Runtime (x64)",
-        "version": "10.0.50903",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Microsoft Windows Desktop Runtime - 9.0.14 (x64)",
-        "version": "9.0.14.35819",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Mozilla Firefox (x64 es-ES)",
-        "version": "148.0.2",
-        "editor": "Mozilla"
-      },
-      {
-        "name": "Mozilla Maintenance Service",
-        "version": "146.0",
-        "editor": "Mozilla"
-      },
-      {
-        "name": "NetTime",
-        "version": "",
-        "editor": "Mark Griffiths"
-      },
-      {
-        "name": "Office 16 Click-to-Run Extensibility Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Office 16 Click-to-Run Licensing Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Office 16 Click-to-Run Localization Component",
-        "version": "16.0.10417.20097",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "OpenOffice 4.1.16",
-        "version": "4.116.9816",
-        "editor": "Apache Software Foundation"
-      },
-      {
-        "name": "Paquete de controladores de Windows - Lexmark International Printer  (01/28/2016 3.9.0.0)",
-        "version": "01/28/2016 3.9.0.0",
-        "editor": "Lexmark International"
-      },
-      {
-        "name": "Paquete de controladores de Windows - Lexmark International Printer  (10/02/2015 3.0.4.0)",
-        "version": "10/02/2015 3.0.4.0",
-        "editor": "Lexmark International"
-      },
-      {
-        "name": "PDFCreator",
-        "version": "3.5.1",
-        "editor": "pdfforge GmbH"
-      },
-      {
-        "name": "PDF-XChange Editor",
-        "version": "7.0.328.2",
-        "editor": "Tracker Software Products (Canada) Ltd."
-      },
-      {
-        "name": "PowerShell 7-x64",
-        "version": "7.5.5.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "PuTTY release 0.83 (64-bit)",
-        "version": "0.83.0.0",
-        "editor": "Simon Tatham"
-      },
-      {
-        "name": "RadiAnt DICOM Viewer (64-bit)",
-        "version": "2025.1.0.1600",
-        "editor": "Medixant"
-      },
-      {
-        "name": "Realtek High Definition Audio Driver",
-        "version": "6.0.1.8335",
-        "editor": "Realtek Semiconductor Corp."
-      },
-      {
-        "name": "RealVNC Viewer 7.15.1",
-        "version": "7.15.1.18",
-        "editor": "RealVNC"
-      },
-      {
-        "name": "RecoveryRobot Hard Drive Recovery version 1.3.3",
-        "version": "1.3.3",
-        "editor": "SharpNight Co,Ltd"
-      },
-      {
-        "name": "Service Pack 2 for Microsoft Office 2010 (KB2687455) 64-Bit Edition",
-        "version": "",
-        "editor": "Microsoft"
-      },
-      {
-        "name": "TightVNC",
-        "version": "2.8.59.0",
-        "editor": "GlavSoft LLC."
-      },
-      {
-        "name": "Update for x64-based Windows Systems (KB5001716)",
-        "version": "8.94.0.0",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "VLC media player",
-        "version": "3.0.21",
-        "editor": "VideoLAN"
-      },
-      {
-        "name": "Watchtower Library - español",
-        "version": "19.0",
-        "editor": "Watchtower Bible and Tract Society of Pennsylvania, Inc."
-      },
-      {
-        "name": "WebView2 Runtime de Microsoft Edge",
-        "version": "146.0.3856.62",
-        "editor": "Microsoft Corporation"
-      },
-      {
-        "name": "Winamp",
-        "version": "5.666",
-        "editor": "Nullsoft, Inc"
-      },
-      {
-        "name": "WinRAR 7.20 (64-bit)",
-        "version": "7.20.0",
-        "editor": "win.rar GmbH"
-      },
-      {
-        "name": "Zoom Workplace",
-        "version": "6.7.8 (32670)",
-        "editor": "Zoom Communications, Inc."
+        "name": "AnyDesk",
+        "version": "7.0.15",
+        "editor": "AnyDesk Software GmbH"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "fecha": "03/05/2026 11:30:00",
+    "sede": "Sede Principal",
+    "area": "UCI ADULTO",
+    "ubicacion": "UCI ADULTO",
+    "tipoProceso": "MISIONAL",
+    "proceso": "UCI ADULTO",
+    "centroCosto": "UCI ADULTO",
+    "piso": "2",
+    "equipo": "UCI-PC-01",
+    "activo": "145210",
+    "usuario": "enfermeria_uci",
+    "usuarioResponsable": "María Gómez",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 10 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Lenovo",
+    "modelo": "ThinkCentre M720s",
+    "tipoEquipo": "Desktop",
+    "serial": "LNV8X2K9",
+    "cpu": "Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz",
+    "coresHilos": "6/6",
+    "memoria": "16 GB",
+    "discoResumen": "Samsung NVMe 512GB (476 GB)",
+    "monitorResumen": "Lenovo L24q",
+    "activoMonitor": "145211",
+    "ramResumen": "8 GB 2400 MHz | 8 GB 2400 MHz",
+    "ip": "172.22.3.45",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.3.1",
+    "mac": "E8-6A-64-7C-1B-2D",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "UCI-P2-01",
+    "observaciones": "Equipo de uso crítico en UCI",
+    "antivirus": "Cortex",
+    "office": "2016",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "E8-6A-64-7C-1B-2D",
+        "ipv4": "172.22.3.45",
+        "gateway": "172.22.3.1",
+        "dns": "172.22.4.51"
       }
     ],
-    "nombreRed": "hun.edu.co",
-    "ssid": "",
-    "id": 2
+    "discos": [
+      {
+        "modelo": "Samsung NVMe 512GB",
+        "serial": "S4EVNX1K",
+        "tam": "476 GB",
+        "interfaz": "NVMe"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "8 GB",
+        "vel": "2400 MHz",
+        "fab": "Micron",
+        "parte": "MTA8ATF1G64AZ",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "8 GB",
+        "vel": "2400 MHz",
+        "fab": "Micron",
+        "parte": "MTA8ATF1G64AZ",
+        "zocalo": "DIMM2"
+      }
+    ],
+    "monitor": {
+      "marca": "Lenovo",
+      "modelo": "L24q",
+      "serial": "V30X1234"
+    },
+    "apps": []
+  },
+  {
+    "id": 4,
+    "fecha": "02/28/2026 14:00:00",
+    "sede": "Sede 3 / Cruz Roja",
+    "area": "FACTURACION SEDE 3",
+    "ubicacion": "SEDE 3",
+    "tipoProceso": "MISIONAL",
+    "proceso": "FACTURACION",
+    "centroCosto": "ADMINISTRACION HOSPITAL",
+    "piso": "1",
+    "equipo": "S3-FAC-01",
+    "activo": "145320",
+    "usuario": "lrodriguez",
+    "usuarioResponsable": "Laura Rodríguez",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 11 Home 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "HP",
+    "modelo": "HP EliteDesk 800 G6",
+    "tipoEquipo": "Desktop",
+    "serial": "MXL7251ABC",
+    "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+    "coresHilos": "8/16",
+    "memoria": "16 GB",
+    "discoResumen": "WD SSD 512GB (476 GB)",
+    "monitorResumen": "HP P24h",
+    "activoMonitor": "145321",
+    "ramResumen": "8 GB 2933 MHz | 8 GB 2933 MHz",
+    "ip": "172.22.5.12",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.5.1",
+    "mac": "FC-3D-2E-1A-4B-5C",
+    "wirelessMac": "FC-3D-2E-1A-4B-5D",
+    "etiquetaPuntoRed": "S3-P1-02",
+    "observaciones": "",
+    "antivirus": "BITDEFENDER",
+    "office": "365",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "FC-3D-2E-1A-4B-5C",
+        "ipv4": "172.22.5.12",
+        "gateway": "172.22.5.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      },
+      {
+        "adaptador": "Wi-Fi",
+        "mac": "FC-3D-2E-1A-4B-5D",
+        "ipv4": "192.168.1.50",
+        "gateway": "192.168.1.1",
+        "dns": "8.8.8.8"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "WD Blue SSD 512GB",
+        "serial": "WD-WX31D",
+        "tam": "476 GB",
+        "interfaz": "SATA"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "8 GB",
+        "vel": "2933 MHz",
+        "fab": "Samsung",
+        "parte": "M378A1K43EB2",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "8 GB",
+        "vel": "2933 MHz",
+        "fab": "Samsung",
+        "parte": "M378A1K43EB2",
+        "zocalo": "DIMM2"
+      }
+    ],
+    "monitor": {
+      "marca": "HP",
+      "modelo": "P24h G4",
+      "serial": "CN0P24H1"
+    },
+    "apps": []
+  },
+  {
+    "id": 5,
+    "fecha": "03/01/2026 08:45:00",
+    "sede": "Sede Principal",
+    "area": "URGENCIA",
+    "ubicacion": "URGENCIAS",
+    "tipoProceso": "MISIONAL",
+    "proceso": "URGENCIAS",
+    "centroCosto": "URGENCIAS",
+    "piso": "1",
+    "equipo": "URG-PC-03",
+    "activo": "145445",
+    "usuario": "medico_urg3",
+    "usuarioResponsable": "Carlos Martínez",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 10 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Dell",
+    "modelo": "OptiPlex 3080",
+    "tipoEquipo": "Desktop",
+    "serial": "DLLG9Y2",
+    "cpu": "Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz",
+    "coresHilos": "4/8",
+    "memoria": "8 GB",
+    "discoResumen": "Seagate HDD 1TB (931 GB)",
+    "monitorResumen": "Dell SE2222H",
+    "activoMonitor": "145446",
+    "ramResumen": "8 GB 2666 MHz",
+    "ip": "172.22.4.88",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.4.1",
+    "mac": "B8-CA-3A-5F-2E-11",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "URG-P1-03",
+    "observaciones": "Equipo con falla en teclado, pendiente reemplazo",
+    "antivirus": "TREND MICRO",
+    "office": "2016",
+    "estado": "NO-EXT",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "B8-CA-3A-5F-2E-11",
+        "ipv4": "172.22.4.88",
+        "gateway": "172.22.4.1",
+        "dns": "172.22.4.51"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "Seagate Barracuda 1TB",
+        "serial": "ZA12WX9Y",
+        "tam": "931.51 GB",
+        "interfaz": "SATA"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "8 GB",
+        "vel": "2666 MHz",
+        "fab": "Hynix",
+        "parte": "HMA81GU6AFR8N",
+        "zocalo": "DIMM1"
+      }
+    ],
+    "monitor": {
+      "marca": "Dell",
+      "modelo": "SE2222H",
+      "serial": "CN0SE22K"
+    },
+    "apps": []
+  },
+  {
+    "id": 6,
+    "fecha": "03/12/2026 10:20:00",
+    "sede": "Sede Principal",
+    "area": "LABORATORIO",
+    "ubicacion": "LABORATORIO CLINICO",
+    "tipoProceso": "MISIONAL",
+    "proceso": "LABORATORIO CLINICO Y PATOLOGIA",
+    "centroCosto": "LABORATORIO",
+    "piso": "1",
+    "equipo": "LAB-PC-02",
+    "activo": "145502",
+    "usuario": "lab_tecnico2",
+    "usuarioResponsable": "Andrés Torres",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 10 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Lenovo",
+    "modelo": "ThinkCentre M90s",
+    "tipoEquipo": "Desktop",
+    "serial": "LNV9Z3M1",
+    "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+    "coresHilos": "8/16",
+    "memoria": "32 GB",
+    "discoResumen": "Samsung NVMe 512GB | WD HDD 2TB",
+    "monitorResumen": "Lenovo T24i",
+    "activoMonitor": "145503",
+    "ramResumen": "16 GB 3200 MHz | 16 GB 3200 MHz",
+    "ip": "172.22.6.33",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.6.1",
+    "mac": "00-1A-2B-3C-4D-5E",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "LAB-P1-02",
+    "observaciones": "",
+    "antivirus": "Cortex",
+    "office": "2021",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "00-1A-2B-3C-4D-5E",
+        "ipv4": "172.22.6.33",
+        "gateway": "172.22.6.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "Samsung NVMe 512GB",
+        "serial": "S5EVNX2K",
+        "tam": "476 GB",
+        "interfaz": "NVMe"
+      },
+      {
+        "modelo": "WD Blue 2TB",
+        "serial": "WD-WCC4N",
+        "tam": "1863 GB",
+        "interfaz": "SATA"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "16 GB",
+        "vel": "3200 MHz",
+        "fab": "Corsair",
+        "parte": "CMK32GX4M2E3200C16",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "16 GB",
+        "vel": "3200 MHz",
+        "fab": "Corsair",
+        "parte": "CMK32GX4M2E3200C16",
+        "zocalo": "DIMM2"
+      }
+    ],
+    "monitor": {
+      "marca": "Lenovo",
+      "modelo": "T24i-20",
+      "serial": "V30T2458"
+    },
+    "apps": []
+  },
+  {
+    "id": 7,
+    "fecha": "02/15/2026 09:00:00",
+    "sede": "Sede Principal",
+    "area": "TALENTO HUMANO",
+    "ubicacion": "OFICINA DE TALENTO HUMANO",
+    "tipoProceso": "APOYO",
+    "proceso": "GESTION DEL TALENTO HUMANO",
+    "centroCosto": "ADMINISTRACION HOSPITAL",
+    "piso": "2",
+    "equipo": "RRHH-PC-01",
+    "activo": "145601",
+    "usuario": "cbuitrago",
+    "usuarioResponsable": "Claudia Buitrago",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 11 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "HP",
+    "modelo": "HP ProBook 450 G9",
+    "tipoEquipo": "Laptop",
+    "serial": "MXL8301XYZ",
+    "cpu": "Intel(R) Core(TM) i5-1235U CPU @ 1.30GHz",
+    "coresHilos": "10/12",
+    "memoria": "16 GB",
+    "discoResumen": "Samsung NVMe 512GB (476 GB)",
+    "monitorResumen": "",
+    "activoMonitor": "",
+    "ramResumen": "8 GB 3200 MHz | 8 GB 3200 MHz",
+    "ip": "172.22.7.55",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.7.1",
+    "mac": "3C-52-82-1A-2B-3C",
+    "wirelessMac": "3C-52-82-1A-2B-3D",
+    "etiquetaPuntoRed": "RH-P2-01",
+    "observaciones": "Laptop asignada a coordinadora de RRHH",
+    "antivirus": "BITDEFENDER",
+    "office": "365",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "3C-52-82-1A-2B-3C",
+        "ipv4": "172.22.7.55",
+        "gateway": "172.22.7.1",
+        "dns": "172.22.4.51"
+      },
+      {
+        "adaptador": "Wi-Fi",
+        "mac": "3C-52-82-1A-2B-3D",
+        "ipv4": "192.168.1.55",
+        "gateway": "192.168.1.1",
+        "dns": "8.8.8.8"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "Samsung PM991a NVMe",
+        "serial": "S4GUNX0K",
+        "tam": "476 GB",
+        "interfaz": "NVMe"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "8 GB",
+        "vel": "3200 MHz",
+        "fab": "Samsung",
+        "parte": "M471A1K43EB1",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "8 GB",
+        "vel": "3200 MHz",
+        "fab": "Samsung",
+        "parte": "M471A1K43EB1",
+        "zocalo": "DIMM2"
+      }
+    ],
+    "monitor": null,
+    "apps": []
+  },
+  {
+    "id": 8,
+    "fecha": "03/14/2026 16:30:00",
+    "sede": "Sede Principal",
+    "area": "RADIOLOGIA",
+    "ubicacion": "RADIOLOGIA",
+    "tipoProceso": "MISIONAL",
+    "proceso": "IMAGENES DIAGNOSTICAS",
+    "centroCosto": "GESTION DE OPERACIONES",
+    "piso": "1",
+    "equipo": "RAD-WS-01",
+    "activo": "145710",
+    "usuario": "rad_lector",
+    "usuarioResponsable": "Dr. Felipe Vargas",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 10 Pro for Workstations 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Dell",
+    "modelo": "Precision 3660",
+    "tipoEquipo": "Desktop",
+    "serial": "DLLP3W5",
+    "cpu": "Intel(R) Core(TM) i9-12900 CPU @ 2.40GHz",
+    "coresHilos": "16/24",
+    "memoria": "64 GB",
+    "discoResumen": "Samsung NVMe 1TB | Samsung NVMe 2TB",
+    "monitorResumen": "Dell U2722D | Dell U2722D",
+    "activoMonitor": "145711",
+    "ramResumen": "16 GB 4800 MHz x4",
+    "ip": "172.22.8.10",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.8.1",
+    "mac": "A0-B1-C2-D3-E4-F6",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "RAD-P1-01",
+    "observaciones": "Workstation de alta gama para lectura de imágenes DICOM",
+    "antivirus": "Cortex",
+    "office": "2021",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "A0-B1-C2-D3-E4-F6",
+        "ipv4": "172.22.8.10",
+        "gateway": "172.22.8.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "Samsung 980 Pro 1TB",
+        "serial": "S5GXNX3K",
+        "tam": "953 GB",
+        "interfaz": "NVMe"
+      },
+      {
+        "modelo": "Samsung 980 Pro 2TB",
+        "serial": "S5GXNX4K",
+        "tam": "1863 GB",
+        "interfaz": "NVMe"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "16 GB",
+        "vel": "4800 MHz",
+        "fab": "Samsung",
+        "parte": "M323R2GA3BB0",
+        "zocalo": "DIMM1"
+      },
+      {
+        "cap": "16 GB",
+        "vel": "4800 MHz",
+        "fab": "Samsung",
+        "parte": "M323R2GA3BB0",
+        "zocalo": "DIMM2"
+      },
+      {
+        "cap": "16 GB",
+        "vel": "4800 MHz",
+        "fab": "Samsung",
+        "parte": "M323R2GA3BB0",
+        "zocalo": "DIMM3"
+      },
+      {
+        "cap": "16 GB",
+        "vel": "4800 MHz",
+        "fab": "Samsung",
+        "parte": "M323R2GA3BB0",
+        "zocalo": "DIMM4"
+      }
+    ],
+    "monitor": {
+      "marca": "Dell",
+      "modelo": "U2722D",
+      "serial": "CN0U2722"
+    },
+    "apps": []
+  },
+  {
+    "id": 9,
+    "fecha": "01/20/2026 10:00:00",
+    "sede": "Sede 3 / Cruz Roja",
+    "area": "ODONTOLOGIA",
+    "ubicacion": "ODONTOLOGIA",
+    "tipoProceso": "MISIONAL",
+    "proceso": "ODONTOLOGIA",
+    "centroCosto": "CLINICA ODONTOLOGICA",
+    "piso": "1",
+    "equipo": "ODO-PC-01",
+    "activo": "145800",
+    "usuario": "odonto1",
+    "usuarioResponsable": "Dra. Sandra Ríos",
+    "dominio": "hun.edu.co",
+    "so": "Microsoft Windows 10 Pro 64 bits",
+    "entidadPropietario": "HUN",
+    "marca": "Asus",
+    "modelo": "ExpertCenter D500SD",
+    "tipoEquipo": "Desktop",
+    "serial": "ASUS8X1K9",
+    "cpu": "Intel(R) Core(TM) i5-12400 CPU @ 2.50GHz",
+    "coresHilos": "6/12",
+    "memoria": "8 GB",
+    "discoResumen": "WD SSD 256GB (238 GB)",
+    "monitorResumen": "Asus VA24EHE",
+    "activoMonitor": "145801",
+    "ramResumen": "8 GB 3200 MHz",
+    "ip": "172.22.9.20",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.9.1",
+    "mac": "D4-E5-F6-A7-B8-C9",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "ODO-P1-01",
+    "observaciones": "",
+    "antivirus": "BITDEFENDER",
+    "office": "2019",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "Ethernet",
+        "mac": "D4-E5-F6-A7-B8-C9",
+        "ipv4": "172.22.9.20",
+        "gateway": "172.22.9.1",
+        "dns": "172.22.4.51"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "WD Green SSD 256GB",
+        "serial": "WD-WCC4X",
+        "tam": "238 GB",
+        "interfaz": "SATA"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "8 GB",
+        "vel": "3200 MHz",
+        "fab": "Crucial",
+        "parte": "CT8G4DFRA32A",
+        "zocalo": "DIMM1"
+      }
+    ],
+    "monitor": {
+      "marca": "Asus",
+      "modelo": "VA24EHE",
+      "serial": "J4LMQS123456"
+    },
+    "apps": []
+  },
+  {
+    "id": 10,
+    "fecha": "03/16/2026 07:30:00",
+    "sede": "Sede Principal",
+    "area": "TICS",
+    "ubicacion": "BODEGA TIC",
+    "tipoProceso": "APOYO",
+    "proceso": "GESTION DE TIC",
+    "centroCosto": "GESTION DE OPERACIONES",
+    "piso": "1",
+    "equipo": "TICS-SRV-01",
+    "activo": "145900",
+    "usuario": "admin_tic",
+    "usuarioResponsable": "Ricardo Ospino",
+    "dominio": "hun.edu.co",
+    "so": "Windows Server 2022 Standard",
+    "entidadPropietario": "HUN",
+    "marca": "Dell",
+    "modelo": "PowerEdge R750",
+    "tipoEquipo": "Servidor",
+    "serial": "DLLSRV01",
+    "cpu": "Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz",
+    "coresHilos": "32/64",
+    "memoria": "128 GB",
+    "discoResumen": "Dell SAS 1.2TB x4 (RAID 10)",
+    "monitorResumen": "",
+    "activoMonitor": "",
+    "ramResumen": "32 GB 3200 MHz x4",
+    "ip": "172.22.1.10",
+    "mascaraRed": "255.255.255.0",
+    "gateway": "172.22.1.1",
+    "mac": "F0-A1-B2-C3-D4-E5",
+    "wirelessMac": "",
+    "etiquetaPuntoRed": "RACK-SRV-01",
+    "observaciones": "Servidor principal de aplicaciones HUN",
+    "antivirus": "Cortex",
+    "office": "N/A",
+    "estado": "Ok",
+    "netAdapters": [
+      {
+        "adaptador": "NIC 1 - Ethernet",
+        "mac": "F0-A1-B2-C3-D4-E5",
+        "ipv4": "172.22.1.10",
+        "gateway": "172.22.1.1",
+        "dns": "172.22.4.51, 172.22.4.52"
+      },
+      {
+        "adaptador": "NIC 2 - Ethernet",
+        "mac": "F0-A1-B2-C3-D4-E6",
+        "ipv4": "172.22.1.11",
+        "gateway": "172.22.1.1",
+        "dns": "172.22.4.51"
+      }
+    ],
+    "discos": [
+      {
+        "modelo": "Dell SAS 1.2TB",
+        "serial": "DLLSAS01",
+        "tam": "1.09 TB",
+        "interfaz": "SAS"
+      },
+      {
+        "modelo": "Dell SAS 1.2TB",
+        "serial": "DLLSAS02",
+        "tam": "1.09 TB",
+        "interfaz": "SAS"
+      },
+      {
+        "modelo": "Dell SAS 1.2TB",
+        "serial": "DLLSAS03",
+        "tam": "1.09 TB",
+        "interfaz": "SAS"
+      },
+      {
+        "modelo": "Dell SAS 1.2TB",
+        "serial": "DLLSAS04",
+        "tam": "1.09 TB",
+        "interfaz": "SAS"
+      }
+    ],
+    "memorias": [
+      {
+        "cap": "32 GB",
+        "vel": "3200 MHz",
+        "fab": "Micron",
+        "parte": "MTA36ASF4G72PZ",
+        "zocalo": "DIMM_A1"
+      },
+      {
+        "cap": "32 GB",
+        "vel": "3200 MHz",
+        "fab": "Micron",
+        "parte": "MTA36ASF4G72PZ",
+        "zocalo": "DIMM_A2"
+      },
+      {
+        "cap": "32 GB",
+        "vel": "3200 MHz",
+        "fab": "Micron",
+        "parte": "MTA36ASF4G72PZ",
+        "zocalo": "DIMM_B1"
+      },
+      {
+        "cap": "32 GB",
+        "vel": "3200 MHz",
+        "fab": "Micron",
+        "parte": "MTA36ASF4G72PZ",
+        "zocalo": "DIMM_B2"
+      }
+    ],
+    "monitor": null,
+    "apps": []
   }
 ]
